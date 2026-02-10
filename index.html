@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>p7-novedad</title>
+    </head>
+    <body>
+        <h1>¡Bienvenido a mi página de novedades!</h1>
+        <p>Aquí encontrarás las últimas noticias y actualizaciones sobre nuestros productos y servicios.</p>
+        <p>¡Mantente atento para más novedades emocionantes!</p>
+
+        <dialog id="modalClasico">
+            <h3>Soy un Modal</h3>
+            <p>No puedes tocar nada de lo que hay atrás hasta que me cierres.</p>
+            <button onclick="this.parentElement.close()">Entendido</button>
+        </dialog>
+        <button onclick="document.getElementById('modalClasico').showModal()">
+            Abrir Modal
+        </button>
+
+        <p>¡Mantente atento para más novedades emocionantes!</p>
+        <p>¡Mantente atento para más novedades emocionantes!</p>
+        <p>¡Mantente atento para más novedades emocionantes!</p>
+
+        <dialog id="noModal">
+            <h3>Aviso no intrusivo</h3>
+            <p>Puedes seguir navegando por la web mientras yo estoy aquí.</p>
+            <button onclick="this.parentElement.close()">Cerrar</button>
+        </dialog>
+
+        <button onclick="document.getElementById('noModal').show()">
+            Abrir Diálogo No Modal
+        </button>
+
+        <p>¡Mantente atento para más novedades emocionantes!</p>
+        <p>¡Mantente atento para más novedades emocionantes!</p>
+        <p>¡Mantente atento para más novedades emocionantes!</p>
+        <p>¡Mantente atento para más novedades emocionantes!</p>
+        <p>¡Mantente atento para más novedades emocionantes!</p>
+        <p>¡Mantente atento para más novedades emocionantes!</p>
+        <p>¡Mantente atento para más novedades emocionantes!</p>
+        <p>¡Mantente atento para más novedades emocionantes!</p>
+    </body>
+</html>
